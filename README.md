@@ -1,5 +1,7 @@
 <div align="center">
 
+[![M8ven Score](https://m8ven.ai/badge/mcp/karangupta8-discover-anything-edcah7?v=b3f2fe04e49b83107eb0f72e1a9cc9e7)](https://m8ven.ai/mcp/karangupta8-discover-anything-edcah7?s=readme)
+
 # Discover Anything
 
 ### Point your coding agent at public data. Find what everyone missed. Then try hard to prove yourself wrong.
@@ -91,7 +93,7 @@ E-001  wrote novelty/TIC-4206066_2026-10-14T143012Z.md
 
 | Rule | How it's checked |
 |---|---|
-| **Numbers come from files** | `discover record` hashes each result file and returns an ID; `discover check-claims WRITEUP.md` flags every number with no `[E-012]` citation, and every citation whose file changed |
+| **Numbers come from files** | `discover record` hashes each result file and returns an ID; `discover check-claims WRITEUP.md` flags every number with no `[E-012]` citation, and every citation wh[...]
 | **Calibrate before searching** | Gate 3 needs evidence tagged `known-answer`, `null` and `injection` (or a human waiver with a reason) |
 | **No moving the goalposts** | `discover freeze settings.yml`; editing it later fails the gate until it is re-frozen *and* a new null test is recorded |
 | **Show the funnel** | `discover funnel add` records real vs null counts per stage, and warns when the null run yields as much as the real run |
@@ -104,7 +106,7 @@ E-001  wrote novelty/TIC-4206066_2026-10-14T143012Z.md
 
 | Astronomy | Literature and hobbyists | Historical |
 |---|---|---|
-| SIMBAD (identifier and cone) · AAVSO VSX · TESS eclipsing binaries (Prša+ 2022) · Gaia DR3 variability · Gaia DR3 non-single stars · APOGEE binaries · NASA Exoplanet Archive (planets, TOIs) · ExoFOP-TESS | arXiv · NASA ADS (token) · Zenodo · GitHub | Smithsonian Global Volcanism Program · Meteoritical Bulletin (manual) · any source you add with `--manual` |
+| SIMBAD (identifier and cone) · AAVSO VSX · TESS eclipsing binaries (Prša+ 2022) · Gaia DR3 variability · Gaia DR3 non-single stars · APOGEE binaries · NASA Exoplanet Archive (planets, TO[...]
 
 ### Also included
 
@@ -127,7 +129,7 @@ E-001  wrote novelty/TIC-4206066_2026-10-14T143012Z.md
 | Domain | Examples | Pack |
 |---|---|---|
 | **Astronomy** | Planet candidates, variable stars, eclipsing binaries, asteroid rotation periods | [astronomy.md](skills/discover-anything/references/domains/astronomy.md) |
-| **Historical archives** | Meteorite falls, volcanic eruptions, animal records, lost ships in digitised letters, newspapers and logbooks | [archives.md](skills/discover-anything/references/domains/archives.md) |
+| **Historical archives** | Meteorite falls, volcanic eruptions, animal records, lost ships in digitised letters, newspapers and logbooks | [archives.md](skills/discover-anything/references/domai[...]
 | **Your field** | Anything with public data, known answers to calibrate on, and a specialist who can confirm | Core loop; your `LESSONS.md` becomes the next pack |
 
 ## How it fits with other tools
